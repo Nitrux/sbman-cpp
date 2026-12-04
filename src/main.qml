@@ -106,8 +106,11 @@ Maui.ApplicationWindow {
                             Layout.fillWidth: true
                             flat: true
                             label1.text: modelData.name
-                            label2.text: modelData.path
-                            label2.elide: Text.ElideMiddle
+                            label2.text: modelData.available
+                                         ? i18n("Available")
+                                         : i18n("Unavailable")
+                            label2.wrapMode: Text.Wrap
+                            iconSource: modelData.available ? "emblem-default" : "emblem-error"
                             enabled: modelData.available
                         }
                     }

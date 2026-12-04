@@ -3,8 +3,11 @@
 
 #include "securebootmanager.h"
 
+#include <QCryptographicHash>
+#include <QFile>
 #include <QFileDevice>
 #include <QFileInfo>
+#include <QRegularExpression>
 #include <QSysInfo>
 
 namespace
@@ -207,6 +210,7 @@ void SecureBootManager::importCertificates()
 
     QStringList arguments{
         mokutil,
+        QStringLiteral("--ignore-keyring"),
         QStringLiteral("--import"),
         QStringLiteral("--root-pw"),
     };
@@ -266,15 +270,37 @@ bool SecureBootManager::certificateEnrolled(const QString &path) const
     if (mokutil.isEmpty() || certificate.isEmpty())
         return false;
 
-    QProcess process;
-    process.start(mokutil, {QStringLiteral("--mok"), QStringLiteral("--test-key"), certificate});
-    if (!process.waitForFinished(3000)) {
-        process.kill();
-        process.waitForFinished(1000);
+    QFile file(certificate);
+    if (!file.open(QIODevice::ReadOnly))
         return false;
-    }
+    const QByteArray der = file.readAll();
+    if (der.isEmpty() || file.error() != QFileDevice::NoError)
+        return false;
+    const QByteArray fingerprint = QCryptographicHash::hash(der, QCryptographicHash::Sha1).toHex();
+    static const QRegularExpression fingerprintPattern(
+        QStringLiteral("(?im)^[^\\S\\r\\n]*SHA1 Fingerprint:[^\\S\\r\\n]*([0-9a-f:]+)[^\\S\\r\\n]*$"));
 
-    return process.exitStatus() == QProcess::NormalExit && process.exitCode() == 0;
+    for (const QString &option : {QStringLiteral("--list-enrolled"), QStringLiteral("--list-new")}) {
+        QProcess process;
+        process.start(mokutil, {option});
+        if (!process.waitForFinished(3000)) {
+            process.kill();
+            process.waitForFinished(1000);
+            return false;
+        }
+        if (process.exitStatus() != QProcess::NormalExit || process.exitCode() != 0)
+            return false;
+
+        const QString listing = QString::fromLocal8Bit(process.readAllStandardOutput());
+        auto matches = fingerprintPattern.globalMatch(listing);
+        while (matches.hasNext()) {
+            const QByteArray listedFingerprint = matches.next().captured(1)
+                .remove(QLatin1Char(':')).toLower().toLatin1();
+            if (listedFingerprint == fingerprint)
+                return true;
+        }
+    }
+    return false;
 }
 
 QString SecureBootManager::missingRequirements() const
