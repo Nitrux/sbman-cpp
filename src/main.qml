@@ -187,8 +187,8 @@ Maui.ApplicationWindow {
                     QQC.Button {
                         Layout.fillWidth: true
                         text: secureBootManager.running
-                              ? i18n("Requesting authorization…")
-                              : i18n("Enroll certificates")
+                              ? i18n("Requesting Authorization…")
+                              : i18n("Enroll Certificates")
                         enabled: secureBootManager.ready
                                   && !secureBootManager.certificatesEnrolled
                                   && !secureBootManager.running

@@ -211,8 +211,8 @@ void SecureBootManager::importCertificates()
     QStringList arguments{
         mokutil,
         QStringLiteral("--ignore-keyring"),
-        QStringLiteral("--import"),
         QStringLiteral("--root-pw"),
+        QStringLiteral("--import"),
     };
     for (const auto &certificate : m_certificates) {
         const QString trustedPath = trustedSystemFilePath(certificate.path, false);
