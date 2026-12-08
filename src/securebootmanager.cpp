@@ -83,8 +83,8 @@ SecureBootManager::SecureBootManager(QObject *parent)
                 const QString output = QString::fromLocal8Bit(m_process.readAll().left(kMaximumProcessOutputSize)).trimmed();
                 if (exitStatus == QProcess::NormalExit && exitCode == 0) {
                     const QString approvalMessage = m_certificates.size() == 1
-                        ? QStringLiteral("The certificate is queued. Reboot and approve the request in MOK Manager.")
-                        : QStringLiteral("The certificates are queued. Reboot and approve both requests in MOK Manager.");
+                        ? QStringLiteral("The certificate is queued. Reboot and approve the request in MOK Manager using your enrollment password.")
+                        : QStringLiteral("The certificates are queued. Reboot and approve both requests in MOK Manager using your enrollment password.");
                     finishEnrollment(
                         true,
                         approvalMessage);
@@ -187,7 +187,7 @@ void SecureBootManager::refresh()
     Q_EMIT stateChanged();
 }
 
-void SecureBootManager::importCertificates()
+void SecureBootManager::importCertificates(const QString &password)
 {
     if (m_running)
         return;
@@ -208,10 +208,49 @@ void SecureBootManager::importCertificates()
         return;
     }
 
+    QByteArray passwordInput = password.toUtf8();
+    if (passwordInput.isEmpty() || passwordInput.size() > 256
+        || passwordInput.contains('\n') || passwordInput.contains('\r') || passwordInput.contains('\0')) {
+        finishEnrollment(false, QStringLiteral("Enter an enrollment password of 1 to 256 bytes without line breaks."));
+        return;
+    }
+
+    const QString openssl = trustedSystemFilePath(QStringLiteral("/usr/bin/openssl"), true);
+    if (openssl.isEmpty()) {
+        finishEnrollment(false, QStringLiteral("openssl is not installed."));
+        return;
+    }
+
+    QProcess hashProcess;
+    hashProcess.start(openssl, {QStringLiteral("passwd"), QStringLiteral("-6"), QStringLiteral("-stdin")});
+    passwordInput.append('\n');
+    hashProcess.write(passwordInput);
+    hashProcess.closeWriteChannel();
+    passwordInput.fill('\0');
+    if (!hashProcess.waitForFinished(3000)) {
+        hashProcess.kill();
+        hashProcess.waitForFinished(1000);
+        finishEnrollment(false, QStringLiteral("Could not generate the enrollment password hash."));
+        return;
+    }
+    const QByteArray passwordHash = hashProcess.readAllStandardOutput().trimmed();
+    if (hashProcess.exitStatus() != QProcess::NormalExit || hashProcess.exitCode() != 0
+        || !passwordHash.startsWith("$6$")) {
+        finishEnrollment(false, QStringLiteral("Could not generate the enrollment password hash."));
+        return;
+    }
+    if (!m_passwordHashFile.open()
+        || m_passwordHashFile.write(passwordHash) != passwordHash.size()
+        || !m_passwordHashFile.flush()) {
+        finishEnrollment(false, QStringLiteral("Could not prepare the enrollment password hash file."));
+        return;
+    }
+
     QStringList arguments{
         mokutil,
         QStringLiteral("--ignore-keyring"),
-        QStringLiteral("--root-pw"),
+        QStringLiteral("--hash-file"),
+        m_passwordHashFile.fileName(),
         QStringLiteral("--import"),
     };
     for (const auto &certificate : m_certificates) {
@@ -223,8 +262,6 @@ void SecureBootManager::importCertificates()
         arguments.append(trustedPath);
     }
 
-    // mokutil uses the root password hash for the one-time MOK approval
-    // password, allowing the GUI to invoke it without a terminal.
     m_running = true;
     m_status = QStringLiteral("Requesting administrator authorization...");
     Q_EMIT stateChanged();
@@ -237,6 +274,8 @@ void SecureBootManager::importCertificates()
 
 void SecureBootManager::finishEnrollment(bool success, const QString &message)
 {
+    if (m_passwordHashFile.isOpen())
+        m_passwordHashFile.remove();
     m_running = false;
     if (success)
         m_certificatesEnrolled = true;

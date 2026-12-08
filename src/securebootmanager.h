@@ -6,6 +6,7 @@
 #include <QProcess>
 #include <QList>
 #include <QString>
+#include <QTemporaryFile>
 #include <QVariantList>
 
 #include <QObject>
@@ -41,7 +42,7 @@ public:
     bool certificatesEnrolled() const;
 
     Q_INVOKABLE void refresh();
-    Q_INVOKABLE void importCertificates();
+    Q_INVOKABLE void importCertificates(const QString &password);
 
 Q_SIGNALS:
     void stateChanged();
@@ -62,4 +63,5 @@ private:
     bool m_secureBootEnabled = false;
     bool m_certificatesEnrolled = false;
     QProcess m_process;
+    QTemporaryFile m_passwordHashFile;
 };

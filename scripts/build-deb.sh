@@ -40,7 +40,7 @@ Section: utils
 Priority: optional
 Architecture: ${target_arch}
 Maintainer: uri_herrera@nxos.org
-Depends: libkf6coreaddons6,libkf6i18n6,libqt6core6t64,libqt6gui6,libqt6qml6,libqt6quick6,libqt6quickcontrols2-6,mauikit (>= 4.0.5),mokutil,pkexec,qml6-module-qtquick,qml6-module-qtquick-controls,qml6-module-qtquick-layouts
+Depends: libkf6coreaddons6,libkf6i18n6,libqt6core6t64,libqt6gui6,libqt6qml6,libqt6quick6,libqt6quickcontrols2-6,mauikit (>= 4.0.5),mokutil,openssl,pkexec,qml6-module-qtquick,qml6-module-qtquick-controls,qml6-module-qtquick-layouts
 Description: Nitrux Secure Boot certificate enrollment utility
  SBMan imports the Secure Boot certificates provided by Nitrux.
 CONTROL

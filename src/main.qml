@@ -184,6 +184,29 @@ Maui.ApplicationWindow {
                         label2.wrapMode: Text.Wrap
                     }
 
+                    Maui.SectionHeader {
+                        Layout.fillWidth: true
+                        text1: i18n("Enrollment Password")
+                        text2: i18n("Choose a separate password and enter it in MOK Manager after reboot to approve the certificates.")
+                        label2.wrapMode: Text.Wrap
+                    }
+
+                    Maui.PasswordField {
+                        id: enrollmentPassword
+                        Layout.fillWidth: true
+                        placeholderText: i18n("Enrollment password")
+                        maximumLength: 256
+                        enabled: !secureBootManager.running && !secureBootManager.certificatesEnrolled
+                    }
+
+                    Maui.PasswordField {
+                        id: confirmEnrollmentPassword
+                        Layout.fillWidth: true
+                        placeholderText: i18n("Confirm enrollment password")
+                        maximumLength: enrollmentPassword.maximumLength
+                        enabled: enrollmentPassword.enabled
+                    }
+
                     QQC.Button {
                         Layout.fillWidth: true
                         text: secureBootManager.running
@@ -192,10 +215,16 @@ Maui.ApplicationWindow {
                         enabled: secureBootManager.ready
                                   && !secureBootManager.certificatesEnrolled
                                   && !secureBootManager.running
+                                  && enrollmentPassword.text.length > 0
+                                  && enrollmentPassword.text === confirmEnrollmentPassword.text
                         Maui.Controls.status: enabled
                                                   ? Maui.Controls.Positive
                                                   : Maui.Controls.Normal
-                        onClicked: secureBootManager.importCertificates()
+                        onClicked: {
+                            secureBootManager.importCertificates(enrollmentPassword.text)
+                            enrollmentPassword.clear()
+                            confirmEnrollmentPassword.clear()
+                        }
                     }
                 }
             }

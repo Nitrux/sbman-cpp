@@ -10,7 +10,7 @@ Secure Boot Manager is a C++ rewrite of [sb-manager](https://github.com/Nitrux/s
 
 ## Usage
 
-Select **Enroll certificates** to queue both certificates. Reboot and approve both requests in MOK Manager.
+Choose and confirm a separate enrollment password, then select **Enroll Certificates** to queue both certificates. Reboot and approve both requests in MOK Manager using that enrollment password.
 
 ## Requirements
 
@@ -22,6 +22,7 @@ Select **Enroll certificates** to queue both certificates. Reboot and approve bo
 ```text
 mauikit (>= 4.0.5)
 mokutil
+openssl
 pkexec
 ```
 
