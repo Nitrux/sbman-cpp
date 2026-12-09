@@ -1,0 +1,231 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the sbman-cpp package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: sbman-cpp\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/sbman-cpp/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52d25a9e30ba94f1fd31be6b2c885f95566ace7516e4351333d96a9fa3d5689e",
+# "contextual:6324c08eb97f4276ac546d538e2ce1370586fc0ff755e6c9664c84ce9e451060"]]
+#: src/main.qml:58
+msgid "About"
+msgstr "关于"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4d99c976beb8827ecac5f4238a3c31790ec19a3249692f93517085c501d427dc",
+# "contextual:733c7ac2cf59503965d6dd6e981152674378b1037b21501a3aab0abc2e508ade"]]
+#: src/main.qml:110
+msgid "Available"
+msgstr "可用"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d3ff98d9eabd34790e848cbfbbbc4d84c63039c08cdce7cc638391abab649363",
+# "contextual:c8ef5b858ee96bd534144f8dedc8445dec42a36ab7412ca31e134178952ac766"]]
+#: src/main.qml:96
+msgid ""
+"Both certificates must be approved in MOK Manager after the next reboot."
+msgstr "下次重启后，必须在MOK Manager中批准这两份证书。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2d81279fb0c4df18649d891d6de99fccbc7ded9b1e00db61e8648a65631bc292",
+# "contextual:30e067cf40922de80f125d8da3db4d46a8e65ae1921f09c7b04e869a3885dc5d"]]
+#: src/main.qml:180
+msgid "Certificate Enrollment"
+msgstr "证书注册"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["69eb41708bcbe92c1cd5a2781ccd6e3483ff518b38a8514fc8edcd14a8c86a5a",
+# "contextual:a484217a25ba2ba3f3438c1bc740b543eeb876f8b831ec05da5fd20f4ac0d9ee"]]
+#: src/main.qml:93
+msgid "Certificates"
+msgstr "证书"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["408512f98136a9ff361acaccd67aa1e66e2b543dfab81922ef13ea653b18ee24",
+# "contextual:d31137a02edc34a7449601e06d9ad969a59db23e62f3ed07e139b5753b404232"]]
+#: src/main.qml:137
+msgid "Check the boot environment and certificate availability."
+msgstr "检查启动环境和证书是否可用。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["54b81389523830bd28d66fb3e43a927edcff515e76a1552b0e7a6a97beb803d0",
+# "contextual:e3e5b53052397017c9f4d5c5fb33d6cb55a80e830f7ca69a004478a2c0430720"]]
+#: src/main.qml:190
+msgid ""
+"Choose a separate password and enter it in MOK Manager after reboot to "
+"approve the certificates."
+msgstr "请选择一个独立的密码，并在下次重启后输入到MOK Manager中以批准证书。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["45c79015ae8c83c3a1568b9af722333b3cba760b4ea3da104714aad6cbd2f679",
+# "contextual:947995cb4aa907a6067aca04f2810f7b546d98cef00809297c74cacf9a1ffc21"]]
+#: src/main.qml:205
+msgid "Confirm enrollment password"
+msgstr "确认注册密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38084d301e3f1a31f3d1b97e95454b22615eeb3fd9d79713a8a3e64099d24f9e",
+# "contextual:ef9d3b3c067e4c36c24efc44b9be148420d7a449dfb482a79297bef261fa4bea"]]
+#: src/main.cpp:41
+msgid "Developer"
+msgstr "开发者"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7df5c456c765e4c30da0afd87be09c7056c30c99acac52ceb15d4acea400c9fd",
+# "contextual:8dd3902dca325fd586ffbe3029e9f41ff6a838eff2e31f0cf3e7b1de7c4cae85"]]
+#: src/main.qml:156
+msgid "Disabled"
+msgstr "禁用"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f4f0ead1116b5b6262acd34416ca92f9896a706976973b14218484693f28a437",
+# "contextual:3bba2aa29ed35204a0850c43a092d2feef36a94c6bc643fc781ad9299af666cf"]]
+#: src/main.qml:155
+msgid "Enabled"
+msgstr "启用"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f98e1fa5a3924a5bcda45574a109abad40c16dc1c519b9b7376745aa947d2e1c",
+# "contextual:b5cf0a0a0f91a24a44bb4c47f6b169e1bbcb61158d7f87b142ee90cb1d1cd2d4"]]
+#: src/main.qml:214
+msgid "Enroll Certificates"
+msgstr "注册证书"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f30a8a5f26e94af40dc07ed0a634731cb6e6d487dcdbb671f3670fd88e6a4403",
+# "contextual:6d32f863efe1a2e70b5f80e00b69504026f2ab5ea7d3be7a372d4bf935b2c621"]]
+#: src/main.cpp:37
+msgid "Enroll the Nitrux Secure Boot certificates."
+msgstr "注册Nitrux安全启动证书"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bd41d7640fab8c2ec579ab7d8869373dbdae6f24b9ed36e334b4caae3a5b4837",
+# "contextual:e73aeb51cc05ec5cbc75d83eb02a244922a976b7142ba01fd23d696acc8ede96"]]
+#: src/main.qml:73
+msgid ""
+"Enroll the Nitrux certificates required by the installed boot packages."
+msgstr "注册安装的引导程序包所需的Nitrux证书"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c4fb62202bad55cf8faf95b549a17217d80365a1b6ff14046afed5818028624a",
+# "contextual:ad0b26a3bce4d9e81d3b2129e3b8f5600ec403216f63798d1f7d667955645f46"]]
+#: src/main.qml:144
+msgid "Enrollment"
+msgstr "注册"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0276e83af99b1c81e734a461c4505497413db63a2bdf61490b6a64af548a521",
+# "contextual:ddae57883fe175ee931a835735d79ac24c065acb3ba46d82da25b410d405a431"]]
+#: src/main.qml:189
+msgid "Enrollment Password"
+msgstr "注册密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0276e83af99b1c81e734a461c4505497413db63a2bdf61490b6a64af548a521",
+# "contextual:f11cb9430cc3d77a69faadc9bf98a4ae90a6b9368ca2374b1364ea1fc0000cf5"]]
+#: src/main.qml:197
+msgid "Enrollment password"
+msgstr "注册密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["807ca4da6f20e7e0f7e91395eed16e3e938d1757c3fa06b07d265725d1676571",
+# "contextual:97af7eb37f37408e0fafeeb8968ddc01d8a19a805086dc6ebcff00da8bf8bb18"]]
+#: src/main.qml:182
+msgid "Queue the certificate for approval in MOK Manager after reboot."
+msgstr "在重启后将证书提交到MOK Manager进行审批"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c3a6d473628c94f4e02d5442b8f656e38ecbe98af149b30674e56c5933fd60bd",
+# "contextual:d76f84ee0e628d9a245136400b18b0a35ffcea2d3620804877a7d1f4cc663f9f"]]
+#: src/main.qml:183
+msgid "Queue the certificates for approval in MOK Manager after reboot."
+msgstr "重启后，将证书提交至MOK Manager进行审批。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["803b714d2455027371abcbc9a6866f5827628ca49593bb6c48b6b7c4ef5b71e2",
+# "contextual:844cc6e70b2d94dd2d3a6f6b14bb7056b2b2809c31b381597450d51779592453"]]
+#: src/main.qml:213
+msgid "Requesting Authorization…"
+msgstr "请求授权…"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d31048939a84da7fa4496d494f1bd13177fe37ab0a62d26fa7a167124ddd84cf",
+# "contextual:b26ff6be0ef94dcf6a89b2e6666dd4f3433522d328468a64088ec3bf41302b9a"]]
+#: src/main.qml:72 src/main.qml:153
+msgid "Secure Boot"
+msgstr "安全启动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46ef2bfdd0ef240dd5bf3c86b932c1b9f8c50403483fa957f483e2d3e98d9f73",
+# "contextual:b0a2cc139343316637de5c634d7de6abd82d3de1a951b6e3fee31232665c3825"]]
+#: src/main.cpp:35 src/main.qml:10
+msgid "Secure Boot Manager"
+msgstr "Secure Boot Manager"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9c073bbfe1ac54a584fdb1b74a3f0e75d89b60854d50bfb24e2251ecde65c536",
+# "contextual:83ecec6a615c9b9e0b26ccaf30cf2616df0cd66cce50c13fa62ccd21393c60d3"]]
+#: src/main.qml:136
+msgid "System Status"
+msgstr "系统状态"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a944b7c3b356f858b17bf91dff85b63b770793b8607a90e7e5c8963bb02539fb",
+# "contextual:6b61498e5b9369e09507a6faa27f4c2c4dba039ee7042f220a2e922e74d4970a"]]
+#: src/main.qml:95
+msgid "The certificate must be approved in MOK Manager after the next reboot."
+msgstr "下次重启后，必须将证书提交至MOK Manager进行审批。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["460b3574e4bdb8ca1d4605109904168e010d6a9b81d9bb6960b28fc14b046c83",
+# "contextual:6ffc76af44674019c5dc737a250db4aa3447a2056dd1ea876ec591bae470cf26"]]
+#: src/main.qml:111
+msgid "Unavailable"
+msgstr "不可用"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["087b7e376b785d318d1c44c182aabdfde3df4c81220c78191b0fbed8d6900a72",
+# "contextual:3580ebd7918502d75fa55ebb839b9eee620feea4152938a868be8ec696e0622c"]]
+#: src/main.cpp:39
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 由Nitrux制作 | 使用MauiKit构建"
