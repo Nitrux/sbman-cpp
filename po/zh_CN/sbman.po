@@ -21,7 +21,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["52d25a9e30ba94f1fd31be6b2c885f95566ace7516e4351333d96a9fa3d5689e",
-# "contextual:6324c08eb97f4276ac546d538e2ce1370586fc0ff755e6c9664c84ce9e451060"]]
+# "contextual:69a30eebfca5eae49311cfc25ffb12059b105eb21aaa800d39fad9794de937f8"]]
 #: src/main.qml:58
 msgid "About"
 msgstr "关于"
@@ -29,24 +29,24 @@ msgstr "关于"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4d99c976beb8827ecac5f4238a3c31790ec19a3249692f93517085c501d427dc",
-# "contextual:733c7ac2cf59503965d6dd6e981152674378b1037b21501a3aab0abc2e508ade"]]
+# "contextual:8a9666d9a9dc81122a1de385ace0c30b41d64a4d9cef027d77329a0971d29e60"]]
 #: src/main.qml:110
 msgid "Available"
 msgstr "可用"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d3ff98d9eabd34790e848cbfbbbc4d84c63039c08cdce7cc638391abab649363",
-# "contextual:c8ef5b858ee96bd534144f8dedc8445dec42a36ab7412ca31e134178952ac766"]]
+# [["6bf7858b9866ab217b8ab2e9ee27cf457365c3e900547e4111aea19a37cbf921",
+# "contextual:8631d8597279050f4e0e1c695b3b49e68311235ce996b8947235a95b1c27ac3c"]]
 #: src/main.qml:96
 msgid ""
 "Both certificates must be approved in MOK Manager after the next reboot."
-msgstr "下次重启后，必须在MOK Manager中批准这两份证书。"
+msgstr "下次重启后，必须在这两个证书都获得MOK管理器的批准。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2d81279fb0c4df18649d891d6de99fccbc7ded9b1e00db61e8648a65631bc292",
-# "contextual:30e067cf40922de80f125d8da3db4d46a8e65ae1921f09c7b04e869a3885dc5d"]]
+# "contextual:ad40ed2a6abc77017813eba06e50ad4713be7a85a4eb7284b3604e7eb58a8588"]]
 #: src/main.qml:180
 msgid "Certificate Enrollment"
 msgstr "证书注册"
@@ -54,33 +54,33 @@ msgstr "证书注册"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["69eb41708bcbe92c1cd5a2781ccd6e3483ff518b38a8514fc8edcd14a8c86a5a",
-# "contextual:a484217a25ba2ba3f3438c1bc740b543eeb876f8b831ec05da5fd20f4ac0d9ee"]]
+# "contextual:358c9c3d613d2e3f946e8938fbc320185f2edd3bb6cd88b99e402267d32cd334"]]
 #: src/main.qml:93
 msgid "Certificates"
 msgstr "证书"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["408512f98136a9ff361acaccd67aa1e66e2b543dfab81922ef13ea653b18ee24",
-# "contextual:d31137a02edc34a7449601e06d9ad969a59db23e62f3ed07e139b5753b404232"]]
+# [["8fe556ab602100ff2ae5d2d67fee6fdbded8394ce0f9a9284c7f210496610e23",
+# "contextual:b695732d840f8c1aea1a091c7fac28bee602f2710ed730f40c201400aee5be13"]]
 #: src/main.qml:137
 msgid "Check the boot environment and certificate availability."
-msgstr "检查启动环境和证书是否可用。"
+msgstr "检查启动环境和证书的可用性。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["54b81389523830bd28d66fb3e43a927edcff515e76a1552b0e7a6a97beb803d0",
-# "contextual:e3e5b53052397017c9f4d5c5fb33d6cb55a80e830f7ca69a004478a2c0430720"]]
+# [["025916875b56c9eb50ddf1655d53c762a1eb975e50d718211fb840ca9c66e26b",
+# "contextual:56048b004c93531abb788f66baf3e5b95643a927643602234978a70a42ddde10"]]
 #: src/main.qml:190
 msgid ""
 "Choose a separate password and enter it in MOK Manager after reboot to "
 "approve the certificates."
-msgstr "请选择一个独立的密码，并在下次重启后输入到MOK Manager中以批准证书。"
+msgstr "请选择一个独立的密码，并在重启后进入MOK管理器中输入该密码以批准证书。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["45c79015ae8c83c3a1568b9af722333b3cba760b4ea3da104714aad6cbd2f679",
-# "contextual:947995cb4aa907a6067aca04f2810f7b546d98cef00809297c74cacf9a1ffc21"]]
+# "contextual:984f401ec788f922ea770ab8882b5132f2880481a839445d747bc2655f0241cc"]]
 #: src/main.qml:205
 msgid "Confirm enrollment password"
 msgstr "确认注册密码"
@@ -88,56 +88,56 @@ msgstr "确认注册密码"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["38084d301e3f1a31f3d1b97e95454b22615eeb3fd9d79713a8a3e64099d24f9e",
-# "contextual:ef9d3b3c067e4c36c24efc44b9be148420d7a449dfb482a79297bef261fa4bea"]]
+# "contextual:e9c0df052d5cf10ae695b6ac111e90e7ae84f4ead5091907df6d069d5cf236c2"]]
 #: src/main.cpp:41
 msgid "Developer"
 msgstr "开发者"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7df5c456c765e4c30da0afd87be09c7056c30c99acac52ceb15d4acea400c9fd",
-# "contextual:8dd3902dca325fd586ffbe3029e9f41ff6a838eff2e31f0cf3e7b1de7c4cae85"]]
+# [["bc5a87a757a557d91ab153a8e500d490fdad9b1e88108603f25f48ed681ab365",
+# "contextual:48dce18674e61b9333e922507d08cd2a0eec6790f745721b11742e6867cb1d3b"]]
 #: src/main.qml:156
 msgid "Disabled"
-msgstr "禁用"
+msgstr "已禁用"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f4f0ead1116b5b6262acd34416ca92f9896a706976973b14218484693f28a437",
-# "contextual:3bba2aa29ed35204a0850c43a092d2feef36a94c6bc643fc781ad9299af666cf"]]
+# [["dfb802238b38fbd49560b461d3ff1ee5cef3a72077c37a1325cb4892c10fd1c8",
+# "contextual:437ebfe21ac1087e15f8197a3a722e83fc6136a2881328249e8467438bdedc53"]]
 #: src/main.qml:155
 msgid "Enabled"
-msgstr "启用"
+msgstr "已启用"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f98e1fa5a3924a5bcda45574a109abad40c16dc1c519b9b7376745aa947d2e1c",
-# "contextual:b5cf0a0a0f91a24a44bb4c47f6b169e1bbcb61158d7f87b142ee90cb1d1cd2d4"]]
+# "contextual:765ff73f744d599e12ab218fba1c1e68466625b8dcef3f54fa802b79a717fb5a"]]
 #: src/main.qml:214
 msgid "Enroll Certificates"
 msgstr "注册证书"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f30a8a5f26e94af40dc07ed0a634731cb6e6d487dcdbb671f3670fd88e6a4403",
-# "contextual:6d32f863efe1a2e70b5f80e00b69504026f2ab5ea7d3be7a372d4bf935b2c621"]]
+# [["de67890a3fee1f5679accb0352c9fb223dc3df39f1d56efacec7d86c9141fe2d",
+# "contextual:cd945f092ac11cc0221cc900f844bd2aade89371015971ba96c96b4dbbf75edc"]]
 #: src/main.cpp:37
 msgid "Enroll the Nitrux Secure Boot certificates."
-msgstr "注册Nitrux安全启动证书"
+msgstr "注册Nitrux安全启动证书。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["bd41d7640fab8c2ec579ab7d8869373dbdae6f24b9ed36e334b4caae3a5b4837",
-# "contextual:e73aeb51cc05ec5cbc75d83eb02a244922a976b7142ba01fd23d696acc8ede96"]]
+# [["608ab1d5178d5d876d0b08350bfff7f2aa5392c489642b4bb60d1864d23ab04f",
+# "contextual:0c28e062192ff404b848a2d648a1d3c337584688175d8539a940244a1ebccf77"]]
 #: src/main.qml:73
 msgid ""
 "Enroll the Nitrux certificates required by the installed boot packages."
-msgstr "注册安装的引导程序包所需的Nitrux证书"
+msgstr "注册已安装的引导程序包所需的Nitrux证书。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c4fb62202bad55cf8faf95b549a17217d80365a1b6ff14046afed5818028624a",
-# "contextual:ad0b26a3bce4d9e81d3b2129e3b8f5600ec403216f63798d1f7d667955645f46"]]
+# "contextual:5efc876fd439ca8a394733a128a45ca5f96694eee0140bbdd777feb4a7f7480f"]]
 #: src/main.qml:144
 msgid "Enrollment"
 msgstr "注册"
@@ -145,7 +145,7 @@ msgstr "注册"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c0276e83af99b1c81e734a461c4505497413db63a2bdf61490b6a64af548a521",
-# "contextual:ddae57883fe175ee931a835735d79ac24c065acb3ba46d82da25b410d405a431"]]
+# "contextual:0b835f59927190b92726bc77eb9fb9a6b9cf2a9d5090a170f1dffdcb20dd92b4"]]
 #: src/main.qml:189
 msgid "Enrollment Password"
 msgstr "注册密码"
@@ -153,31 +153,31 @@ msgstr "注册密码"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c0276e83af99b1c81e734a461c4505497413db63a2bdf61490b6a64af548a521",
-# "contextual:f11cb9430cc3d77a69faadc9bf98a4ae90a6b9368ca2374b1364ea1fc0000cf5"]]
+# "contextual:55fdc419d870306f9ca01f3c11ac79118d9d617fb3fef81d12ef4243e9d1e02a"]]
 #: src/main.qml:197
 msgid "Enrollment password"
 msgstr "注册密码"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["807ca4da6f20e7e0f7e91395eed16e3e938d1757c3fa06b07d265725d1676571",
-# "contextual:97af7eb37f37408e0fafeeb8968ddc01d8a19a805086dc6ebcff00da8bf8bb18"]]
+# [["7028dfb92b9b08af12851442f5c21078e7db477417f422f5ffab1ae4ca2f69dd",
+# "contextual:5f3d5db337554525f25e855a288a7103806056155b98bd11308a0123dc1e30bd"]]
 #: src/main.qml:182
 msgid "Queue the certificate for approval in MOK Manager after reboot."
-msgstr "在重启后将证书提交到MOK Manager进行审批"
+msgstr "重启后，将证书提交至MOK管理器进行审批。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c3a6d473628c94f4e02d5442b8f656e38ecbe98af149b30674e56c5933fd60bd",
-# "contextual:d76f84ee0e628d9a245136400b18b0a35ffcea2d3620804877a7d1f4cc663f9f"]]
+# [["2077bebc5515aae55eda8b04bd256e0b0eb41f55f2910e20f685510cdbe5d9f9",
+# "contextual:733c01999f6e9cc4a2562b9533d9441ef7f3c940f64678071b41862df0622c5a"]]
 #: src/main.qml:183
 msgid "Queue the certificates for approval in MOK Manager after reboot."
-msgstr "重启后，将证书提交至MOK Manager进行审批。"
+msgstr "重启后，将证书提交至MOK管理器进行审核。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["803b714d2455027371abcbc9a6866f5827628ca49593bb6c48b6b7c4ef5b71e2",
-# "contextual:844cc6e70b2d94dd2d3a6f6b14bb7056b2b2809c31b381597450d51779592453"]]
+# "contextual:7d9a742d01cba120ae05e20fe4c9d71846230c5b3c926485d7505a0701a4aec9"]]
 #: src/main.qml:213
 msgid "Requesting Authorization…"
 msgstr "请求授权…"
@@ -185,7 +185,7 @@ msgstr "请求授权…"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d31048939a84da7fa4496d494f1bd13177fe37ab0a62d26fa7a167124ddd84cf",
-# "contextual:b26ff6be0ef94dcf6a89b2e6666dd4f3433522d328468a64088ec3bf41302b9a"]]
+# "contextual:ebabb9fbd0007518ed4d0241800daf78fb9ab93a16c1c3d1259390c09c17b79d"]]
 #: src/main.qml:72 src/main.qml:153
 msgid "Secure Boot"
 msgstr "安全启动"
@@ -193,7 +193,7 @@ msgstr "安全启动"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["46ef2bfdd0ef240dd5bf3c86b932c1b9f8c50403483fa957f483e2d3e98d9f73",
-# "contextual:b0a2cc139343316637de5c634d7de6abd82d3de1a951b6e3fee31232665c3825"]]
+# "contextual:d2523c5e17f5546ba8e31dffcb1e99ea5ade274bdaaa12474ec5dcc3aca8f177"]]
 #: src/main.cpp:35 src/main.qml:10
 msgid "Secure Boot Manager"
 msgstr "Secure Boot Manager"
@@ -201,31 +201,31 @@ msgstr "Secure Boot Manager"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9c073bbfe1ac54a584fdb1b74a3f0e75d89b60854d50bfb24e2251ecde65c536",
-# "contextual:83ecec6a615c9b9e0b26ccaf30cf2616df0cd66cce50c13fa62ccd21393c60d3"]]
+# "contextual:dac82f69293d8229d66f6e45b6fef0a30c953360f59ac672a33d7d116107f21a"]]
 #: src/main.qml:136
 msgid "System Status"
 msgstr "系统状态"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a944b7c3b356f858b17bf91dff85b63b770793b8607a90e7e5c8963bb02539fb",
-# "contextual:6b61498e5b9369e09507a6faa27f4c2c4dba039ee7042f220a2e922e74d4970a"]]
+# [["26952a801361784025c270b09f9fe9e96ffababcddbbc754f9837048fe041341",
+# "contextual:cce5a556ee0d0767c5c04e71c3569c5a8c6508b855e8fad38c1ffed8b6fa5763"]]
 #: src/main.qml:95
 msgid "The certificate must be approved in MOK Manager after the next reboot."
-msgstr "下次重启后，必须将证书提交至MOK Manager进行审批。"
+msgstr "下次重启后，必须在中断点管理器中批准该证书。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["460b3574e4bdb8ca1d4605109904168e010d6a9b81d9bb6960b28fc14b046c83",
-# "contextual:6ffc76af44674019c5dc737a250db4aa3447a2056dd1ea876ec591bae470cf26"]]
+# "contextual:c629f49daab5b6bebd01ec9865d30d3f97c3fc457927c0a4d343f028097c400e"]]
 #: src/main.qml:111
 msgid "Unavailable"
 msgstr "不可用"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["087b7e376b785d318d1c44c182aabdfde3df4c81220c78191b0fbed8d6900a72",
-# "contextual:3580ebd7918502d75fa55ebb839b9eee620feea4152938a868be8ec696e0622c"]]
+# [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
+# "contextual:fed7506d2a041067f23ee8f4c82d85d81dd6a3479aea34ac2a856d23b92af2ff"]]
 #: src/main.cpp:39
 msgid "© %1 Made by Nitrux | Built with MauiKit"
-msgstr "© %1 由Nitrux制作 | 使用MauiKit构建"
+msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"

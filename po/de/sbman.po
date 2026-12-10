@@ -20,16 +20,16 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b7defbf9cff089f6d915b75d10301b31720c03d65461d73f4f95edd68560b8fe",
-# "contextual:4e62d01bef6c8c76d0cc1e6c7d397ecdefabaf44cfccd76feaaca22df21086ed"]]
+# [["32b332a3e90d33f2251bc0bf673e4427bd4a2457f735097314a004e687b4f392",
+# "contextual:4fb57b604b3cae84bb80db6d0984cf0803b63747386737c78c74baec78753235"]]
 #: src/main.qml:58
 msgid "About"
-msgstr "Über uns"
+msgstr "Über"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3aa55273aef4f7a790e116e9a3064b3a9bfda6e8da781cac86a7bb8f1168d242",
-# "contextual:7ee3925742f60ace2047d36b7928920ea73026325146bd68f34900797f6d398b"]]
+# "contextual:3ce977d25ec2b5b2e2d9bd4e1690783e5c9dc4d65edee8171087458129127115"]]
 #: src/main.qml:110
 msgid "Available"
 msgstr "Verfügbar"
@@ -37,7 +37,7 @@ msgstr "Verfügbar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a7c4d0c223abae520bfc6189a68662f005742dc913f5723aa6305b764334d3f8",
-# "contextual:1d70c7ebbe4fa52a8df52008ca776aaf702d566dacf5242215f6b025a5eacb41"]]
+# "contextual:5a85bf9ee45c034b83c285880ab3e21aa038fa3e01e3187b7d0d720ba4234a6d"]]
 #: src/main.qml:96
 msgid ""
 "Both certificates must be approved in MOK Manager after the next reboot."
@@ -47,16 +47,16 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["be6930d86d824e42e9bfc5c2fe46a7fd61f8f642d473cc06267eaf5162cf9244",
-# "contextual:88001e7a3697d04715b5452c7d782057b79a7247225f6cd130bfc188961d5d65"]]
+# [["95f9837289eb49c197628d5e48e0014f88d2bf81e666aecc25c169382c70e29e",
+# "contextual:5153f03e6d5c692deca44d391d7b36e1bf6afe56dfba11dae02678d0895128c0"]]
 #: src/main.qml:180
 msgid "Certificate Enrollment"
-msgstr "Zertifikatsanmeldung"
+msgstr "Zertifikatsanmeldung für Secure Boot bei Nitrux Linux"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["cd2b96c719f75716a827468fdf31be2560531b077977ce81e8512c5648360106",
-# "contextual:02e6bb7ebec603ca8ac2d38a5956964050014863131ce11e6cc818ead83dae80"]]
+# "contextual:58ab5fe90f6448b51f5525c9c0e01615baf98b1be4039d2651589d60f546ad3b"]]
 #: src/main.qml:93
 msgid "Certificates"
 msgstr "Zertifikate"
@@ -64,7 +64,7 @@ msgstr "Zertifikate"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9e0d8d38a0a3e4d9356ea8794bff8b6dc93bc0d310bfdf8c982164c73df60a6e",
-# "contextual:faa4cbba436a06c7af4c9474f16dfc03dfd2da09ebdf553f570bdedabc90971e"]]
+# "contextual:7d597cb3c6f7e3518327c312ae98eb2c4f846ffdd836eacd0f3be6c2dc279912"]]
 #: src/main.qml:137
 msgid "Check the boot environment and certificate availability."
 msgstr ""
@@ -72,28 +72,28 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6f97a3056f9c46bf8a337a2a9f09fa36fe13b0e3b638450c28accf37754738a8",
-# "contextual:9ea6447f18280454c4fa9c151d118d40d48b9a8f7aeb2b8037689f7b704ba75b"]]
+# [["0a0a6feca3f7ecc81e0c22bd4962295a115d0fe1acc38e4a8bdf7d99ffd16faf",
+# "contextual:88f0451c3334f231a1c0aa1c264c005150ad8a56c379d52fabcc91ec28a49cde"]]
 #: src/main.qml:190
 msgid ""
 "Choose a separate password and enter it in MOK Manager after reboot to "
 "approve the certificates."
 msgstr ""
-"Wählen Sie ein separates Passwort aus und geben Sie es nach dem Neustart im "
-"MOK Manager ein, um die Zertifikate zu genehmigen."
+"Wählen Sie ein separates Passwort aus und geben Sie es im MOK Manager nach "
+"dem Neustart ein, um die Zertifikate zu genehmigen."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2689b0aa869d4e49d8ff1a582926ebc039d5775ee27d4c131b54c5848cb2cfad",
-# "contextual:b50ec83f5afebb1d058c9356418179ea16f970b95c5f344ed8e861665a0f0f8f"]]
+# [["3010fdc6ab6597068e92d7e81d2b70ce7633f0d59ea6acf8ce6a8f32ba0c1be7",
+# "contextual:9832be1fc5bbfec49dd0ecc54232632dc6907bbe943073a004613f8d753cfb26"]]
 #: src/main.qml:205
 msgid "Confirm enrollment password"
-msgstr "Bestätigen Sie das Anmeldepasswort"
+msgstr "Bestätigen Sie Ihr Anmeldepasswort"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bc16e42843110a44bae8ed26867bc0d4549f86bb4755a0091ea4bb686cad43e4",
-# "contextual:4176ab64f1680c424bcde113812c09cedc81c942b39f0036dce34d904a487359"]]
+# "contextual:dc2e42498fa6425ac8be2cd75f8e9bf7ceeafe708d93da69a10877973b708360"]]
 #: src/main.cpp:41
 msgid "Developer"
 msgstr "Entwickler"
@@ -101,7 +101,7 @@ msgstr "Entwickler"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["89fc217b35a43e58e6eb1c509b505c69306f389d7104d9c760fa782ce0435054",
-# "contextual:1ff360d9478d3ab4f2a5f45be4590c1a635e583ddc717e2bcd65483168f201a7"]]
+# "contextual:0c74ef044ba66895d7d1abcc17695d1433af2d7762709e3ef4f291c31d02e050"]]
 #: src/main.qml:156
 msgid "Disabled"
 msgstr "Deaktiviert"
@@ -109,7 +109,7 @@ msgstr "Deaktiviert"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["10639ced8abf462b27793ae98b66394ad761dc73d7c90eab5635aeaa6d8e7bc2",
-# "contextual:cbd983ae828d7d2c8e616eeaa97c9598a97c673d334c080424a1a4e2e5f25863"]]
+# "contextual:a844ac8593c4a9f680ec47aaf2cb7c71fc0d65a9372dfeeeb44105cea4e69e32"]]
 #: src/main.qml:155
 msgid "Enabled"
 msgstr "Aktiviert"
@@ -117,7 +117,7 @@ msgstr "Aktiviert"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d9c87c79cce9f2cad1538df296fa2766098f3f4eea1b59df5149d6092bd925dc",
-# "contextual:52ec16618a59d3655bd6c760a75a93c6cc657353e017924e04eaee238e19a0a8"]]
+# "contextual:2cbb3236fdf4fdd7e4977719ec9bc8b3a7e154ffc8264cdff2069679002913ab"]]
 #: src/main.qml:214
 msgid "Enroll Certificates"
 msgstr "Zertifikate registrieren"
@@ -125,7 +125,7 @@ msgstr "Zertifikate registrieren"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b8674dcf0f5c3d83a2d19ffc1078c39e764924514b62c12b102ebdd9299efe7f",
-# "contextual:5e9f96e302bd783462681e27f16d320f53e4d53bf160f57b73b40e322b91395e"]]
+# "contextual:2749b0bbc7f45776a613bf7352621c83f82aa0ef28131a42a110b2d6fee8beb8"]]
 #: src/main.cpp:37
 msgid "Enroll the Nitrux Secure Boot certificates."
 msgstr "Registrieren Sie die Secure Boot-Zertifikate von Nitrux."
@@ -133,7 +133,7 @@ msgstr "Registrieren Sie die Secure Boot-Zertifikate von Nitrux."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3b8e06497321393f7a7e8fddd3742d9a898a83742a0231c6b5cad24e24809052",
-# "contextual:76bb753bcd670fa53418d9da4072b29b95cea950c7287f2c56447a05b89458d6"]]
+# "contextual:821706b96abc6ce600c926b958886fe32af16c02cc63ac910f9df4c550fe9412"]]
 #: src/main.qml:73
 msgid ""
 "Enroll the Nitrux certificates required by the installed boot packages."
@@ -143,16 +143,16 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["566fe2d04fbbe014a3095adbb57544bb8633141589f17799e78a068f1dbe1aec",
-# "contextual:184d9c50e3ee35bf6ecb19a6cd6d0a6897bc2b2e5253be3d936da9465e647c0b"]]
+# [["32ddf6ae0bab461e91e8ceeb6977a37e132cfc8ed3dfaacafd3de9d6bb29559b",
+# "contextual:5dddc17bcbb14744a1e50683fc3506e2383fbcb146f86f386c40fb1de6d165af"]]
 #: src/main.qml:144
 msgid "Enrollment"
-msgstr "Registrierung"
+msgstr "Anmeldung"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ce113e438c35dd5636e5ddccc167c8479eb4de4e6567f8d3ac3ed1b21020ddc2",
-# "contextual:2c372fd896e994d97a566f47499dc38d2ff305dd956ef1fc70722f58c12ec0ab"]]
+# "contextual:f06ddd10b8c8368bfac5949e7ddfadec970ad2b4c409929fc4bb6d44264e780b"]]
 #: src/main.qml:189
 msgid "Enrollment Password"
 msgstr "Registrierungspasswort"
@@ -160,43 +160,43 @@ msgstr "Registrierungspasswort"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ce113e438c35dd5636e5ddccc167c8479eb4de4e6567f8d3ac3ed1b21020ddc2",
-# "contextual:59179416d45c1262a9b5a3b9d5c40550c9b160ef781b5467834e832bd8a716f0"]]
+# "contextual:d0629e22a075858ea368a83a61df51eb2bd5ac81cc064511390d724fb8deb7e5"]]
 #: src/main.qml:197
 msgid "Enrollment password"
 msgstr "Registrierungspasswort"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c9a11f0af52b83bb397a34576aeca51b6f448cee02e73416be5561dc3fccaf0e",
-# "contextual:9ffebc46641bbe4da67be581ebdf52559e38709896210d941cecece751945512"]]
+# [["5a2a87fc4fc00f9c53c78f1e0eb7ef7875e67ed47624ab07ee095a2301fe97bb",
+# "contextual:a7a62aec69d42411c774b7ec611ef56513f2797ec435efc829b8d973e69fb083"]]
 #: src/main.qml:182
 msgid "Queue the certificate for approval in MOK Manager after reboot."
 msgstr ""
-"Das Zertifikat wird nach dem Neustart in der MOK-Verwaltung zur Genehmigung "
-"eingereicht."
+"Stellen Sie das Zertifikat nach dem Neustart zur Genehmigung im MOK Manager "
+"an."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4050a92e903129de807af2b19161e5579d825873cfa426bb5e675767e17c4e18",
-# "contextual:91da8326a4c25aef9ca79588f639da6e47a1d3a9a60e7dcdaf1cf21dd1a6b66a"]]
+# [["39f9e8fd9155ffa991baf0c31fe465e35ff6f636b55a8ba37169d27dd5868490",
+# "contextual:8a8226aed01d7bad31cc23b80ed972a77f45934d791c3fc09370e76af982dca9"]]
 #: src/main.qml:183
 msgid "Queue the certificates for approval in MOK Manager after reboot."
 msgstr ""
-"Nach dem Neustart werden die Zertifikate zur Genehmigung im MOK Manager "
-"eingereicht."
+"Stellen Sie die Zertifikate nach dem Neustart zur Genehmigung im MOK Manager"
+" an."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7f81dadf30117826320f1b3d3a9071c9664f9bbf9d14a16c7de49cde89026ef5",
-# "contextual:469c44de37c09d903df3230282206d573d2b274543b7b2ce4a04f0cf634730da"]]
+# [["3b7e79f52cba4422aed53fcc846a6e4f85dffd37288de46ac3bc61b304dfdbaa",
+# "contextual:ca8b7f686b0cb36cf3acb029c7fcb77fdeb31326ccd22f2aac91cf0fa792800a"]]
 #: src/main.qml:213
 msgid "Requesting Authorization…"
-msgstr "Autorisierung wird angefordert…"
+msgstr "Autorisierung erforderlich…"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["208b86c7637b82ee891d0c3edbc15a778a4db94c2f7ea6a27f8397d56b6e0cb1",
-# "contextual:bd8fdd92f5246fb288ba01165d62bf9b927b2bcbafe715eaf1575ced98981697"]]
+# "contextual:a790b5c76883f8e6c4ceb440c108f40e5994cf23b3b318639f1915cf787d8ab5"]]
 #: src/main.qml:72 src/main.qml:153
 msgid "Secure Boot"
 msgstr "Secure Boot"
@@ -204,7 +204,7 @@ msgstr "Secure Boot"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["46ef2bfdd0ef240dd5bf3c86b932c1b9f8c50403483fa957f483e2d3e98d9f73",
-# "contextual:85cae5eff65c714fb014fec8c3cb288dd456de2672d485642ebc013dfc99efec"]]
+# "contextual:6ab084cdbb7b57d06d69decedf78d70308c91fe9e022b56454be9656971b4333"]]
 #: src/main.cpp:35 src/main.qml:10
 msgid "Secure Boot Manager"
 msgstr "Secure Boot Manager"
@@ -212,7 +212,7 @@ msgstr "Secure Boot Manager"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8d5cb1ee2270b0262d135a8bbdc65e8abc4ddec7613d8cfb00dcd0ba2503b3a9",
-# "contextual:32842cc5af22542d59284132def28af55d6ac7bd41f8d9e795bf57178aac2c4b"]]
+# "contextual:24759f07b8e8f78abf047c717e756fb5ebd3fc0508ea4d6547970b51ab3c3cfc"]]
 #: src/main.qml:136
 msgid "System Status"
 msgstr "Systemstatus"
@@ -220,7 +220,7 @@ msgstr "Systemstatus"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d9c00b809c67c6311e9232c7fcda780bafbd066307573dc19b1197342a8a7832",
-# "contextual:2fdd3369e447ed04104e169f82669549f182f096947cfdc5062c923143239548"]]
+# "contextual:c976059dc13210ba42b25a04757a4001c89323785fb3fe59d6e4a9ad51534dbc"]]
 #: src/main.qml:95
 msgid "The certificate must be approved in MOK Manager after the next reboot."
 msgstr ""
@@ -230,15 +230,15 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5db96a2a9332950f534d76f2f5bcca55dd81afcfd73be8781f94f132e553b51d",
-# "contextual:ec469e91799faa12a3420203250eda3d620c2def364aa4c85fc29e20c2557ce6"]]
+# "contextual:16f7876904494a5d5146579030d19d87af89f55407beeb67c1aa7910cfcb1377"]]
 #: src/main.qml:111
 msgid "Unavailable"
 msgstr "Nicht verfügbar"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ea4f1598a9d7db167625c174caad31c7e3ef05e64e6e012fc535a98090d56828",
-# "contextual:dab08718d3abd73f974cb841e83c14b97b9548b17b6d348d206cbf1a7cf139ff"]]
+# [["f2bb25115995132edacbe9201bd7bacfc7c9d71946fd77f0287daf9717e8e34b",
+# "contextual:87bc90f7d275a9b4d41eff8cf029f8f47ee6d9cad8895b3963c6859cf7f4409e"]]
 #: src/main.cpp:39
 msgid "© %1 Made by Nitrux | Built with MauiKit"
-msgstr "© %1 Hergestellt von Nitrux | Mit MauiKit entwickelt"
+msgstr "© %1 entwickelt von Nitrux | Erstellt mit MauiKit"
