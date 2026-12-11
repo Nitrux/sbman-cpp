@@ -203,14 +203,15 @@ msgid "Secure Boot"
 msgstr "Secure Boot"
 
 # Machine translated by TolkTolk.
-#
-#
+# 
+# 
+# 
 # TolkTolk records:
 # [["46ef2bfdd0ef240dd5bf3c86b932c1b9f8c50403483fa957f483e2d3e98d9f73",
 # "contextual:40b8f787b43a09afa53915cc0952e1384d9f7029e315236adc20230ac0522704"]]
 # TolkTolk records:
 # [["46ef2bfdd0ef240dd5bf3c86b932c1b9f8c50403483fa957f483e2d3e98d9f73",
-# "contextual:40b8f787b43a09afa53915cc0952e1384d9f7029e315236adc20230ac0522704"]]
+# "contextual:ccd02e1f8bae6e73e78eec2023034b1ed2b3fe2b78299bc919504d3f20bddc46"]]
 # TolkTolk records:
 # [["46ef2bfdd0ef240dd5bf3c86b932c1b9f8c50403483fa957f483e2d3e98d9f73",
 # "contextual:ccd02e1f8bae6e73e78eec2023034b1ed2b3fe2b78299bc919504d3f20bddc46"]]
