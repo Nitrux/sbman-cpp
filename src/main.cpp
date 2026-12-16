@@ -41,8 +41,8 @@ int main(int argc, char *argv[])
     about.addAuthor(QStringLiteral("Uri Herrera"), i18n("Developer"), QStringLiteral("uri_herrera@nxos.org"));
     about.setHomepage(QStringLiteral("https://nxos.org"));
     about.setProductName(QByteArrayLiteral("nitrux/sbman"));
-    about.setOrganizationDomain(QByteArrayLiteral("nxos.org"));
-    about.setDesktopFileName(QStringLiteral("org.nxos.sbman"));
+    about.setOrganizationDomain(QByteArrayLiteral("org.nitrux.sbman"));
+    about.setDesktopFileName(QStringLiteral("org.nitrux.sbman"));
     about.setProgramLogo(app.windowIcon());
     KAboutData::setApplicationData(about);
 
@@ -53,7 +53,7 @@ int main(int argc, char *argv[])
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
     engine.rootContext()->setContextProperty(QStringLiteral("secureBootManager"), &manager);
 
-    const QUrl url(QStringLiteral("qrc:/qt/qml/app/nxos/sbman/main.qml"));
+    const QUrl url(QStringLiteral("qrc:/qt/qml/org/nitrux/sbman/main.qml"));
     QObject::connect(&engine,
                      &QQmlApplicationEngine::objectCreated,
                      &app,

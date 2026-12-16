@@ -8,7 +8,7 @@ qt_add_executable(${PROJECT_NAME}
     ${SBMAN_SOURCES})
 
 qt_add_qml_module(${PROJECT_NAME}
-    URI app.nxos.sbman
+    URI org.nitrux.sbman
     VERSION 1.0
     NO_PLUGIN
     NO_IMPORT_SCAN
@@ -29,7 +29,7 @@ target_link_libraries(${PROJECT_NAME}
 
 install(TARGETS ${PROJECT_NAME} ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
 install(FILES
-    ${CMAKE_CURRENT_SOURCE_DIR}/../org.nxos.sbman.desktop
+    ${CMAKE_CURRENT_SOURCE_DIR}/../data/org.nitrux.sbman.desktop
     DESTINATION ${KDE_INSTALL_APPDIR})
 
 qt_finalize_target(${PROJECT_NAME})
