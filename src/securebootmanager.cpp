@@ -10,6 +10,8 @@
 #include <QRegularExpression>
 #include <QSysInfo>
 
+#include <KLocalizedString>
+
 namespace
 {
 constexpr auto kMokutilPath = "/usr/bin/mokutil";
@@ -45,14 +47,14 @@ bool trustedCertificateFile(const QString &path)
 const QList<SecureBootManager::Certificate> certificateDefinitions()
 {
     const SecureBootManager::Certificate kernelCertificate{
-        QStringLiteral("Nitrux kernel Secure Boot certificate"),
+        i18n("Nitrux kernel Secure Boot certificate"),
         QStringLiteral("/usr/share/nitrux/secure-boot/kernel.cer")};
 
     if (QSysInfo::currentCpuArchitecture() == QStringLiteral("arm64"))
         return {kernelCertificate};
 
     return {
-        {QStringLiteral("Nitrux GRUB Secure Boot certificate"),
+        {i18n("Nitrux GRUB Secure Boot certificate"),
          QStringLiteral("/usr/share/grub/nitrux-secure-boot.cer")},
         kernelCertificate,
     };
@@ -68,8 +70,8 @@ SecureBootManager::SecureBootManager(QObject *parent)
             return;
 
         const QString message = error == QProcess::FailedToStart
-            ? QStringLiteral("Could not start pkexec or mokutil.")
-            : QStringLiteral("The Secure Boot enrollment process stopped unexpectedly.");
+            ? i18n("Could not start pkexec or mokutil.")
+            : i18n("The Secure Boot enrollment process stopped unexpectedly.");
         finishEnrollment(false, message);
     });
 
@@ -83,8 +85,8 @@ SecureBootManager::SecureBootManager(QObject *parent)
                 const QString output = QString::fromLocal8Bit(m_process.readAll().left(kMaximumProcessOutputSize)).trimmed();
                 if (exitStatus == QProcess::NormalExit && exitCode == 0) {
                     const QString approvalMessage = m_certificates.size() == 1
-                        ? QStringLiteral("The certificate is queued. Reboot and approve the request in MOK Manager using your enrollment password.")
-                        : QStringLiteral("The certificates are queued. Reboot and approve both requests in MOK Manager using your enrollment password.");
+                        ? i18n("The certificate is queued. Reboot and approve the request in MOK Manager using your enrollment password.")
+                        : i18n("The certificates are queued. Reboot and approve both requests in MOK Manager using your enrollment password.");
                     finishEnrollment(
                         true,
                         approvalMessage);
@@ -92,7 +94,7 @@ SecureBootManager::SecureBootManager(QObject *parent)
                 }
 
                 const QString detail = output.isEmpty() ? QString() : QStringLiteral("\n\n%1").arg(output);
-                finishEnrollment(false, QStringLiteral("mokutil could not queue the certificates.%1").arg(detail));
+                finishEnrollment(false, i18n("mokutil could not queue the certificates.%1", detail));
             });
 
     refresh();
@@ -171,15 +173,15 @@ void SecureBootManager::refresh()
     if (m_ready) {
         m_status = m_certificatesEnrolled
             ? (m_certificates.size() == 1
-                   ? QStringLiteral("The Nitrux kernel certificate is already enrolled or queued.")
-                   : QStringLiteral("The Nitrux certificates are already enrolled or queued."))
+                   ? i18n("The Nitrux kernel certificate is already enrolled or queued.")
+                   : i18n("The Nitrux certificates are already enrolled or queued."))
             : m_secureBootEnabled
             ? (m_certificates.size() == 1
-                   ? QStringLiteral("Secure Boot is enabled. The Nitrux kernel certificate is ready to enroll.")
-                   : QStringLiteral("Secure Boot is enabled. Both Nitrux certificates are ready to enroll."))
+                   ? i18n("Secure Boot is enabled. The Nitrux kernel certificate is ready to enroll.")
+                   : i18n("Secure Boot is enabled. Both Nitrux certificates are ready to enroll."))
             : (m_certificates.size() == 1
-                   ? QStringLiteral("The Nitrux kernel certificate is ready. Secure Boot is currently disabled.")
-                   : QStringLiteral("Both Nitrux certificates are ready. Secure Boot is currently disabled."));
+                   ? i18n("The Nitrux kernel certificate is ready. Secure Boot is currently disabled.")
+                   : i18n("Both Nitrux certificates are ready. Secure Boot is currently disabled."));
     } else {
         m_status = missingRequirements();
     }
@@ -204,20 +206,20 @@ void SecureBootManager::importCertificates(const QString &password)
     const QString pkexec = trustedSystemFilePath(QString::fromLatin1(kPkexecPath), true);
     const QString mokutil = trustedSystemFilePath(QString::fromLatin1(kMokutilPath), true);
     if (pkexec.isEmpty() || mokutil.isEmpty()) {
-        finishEnrollment(false, QStringLiteral("pkexec is not installed."));
+        finishEnrollment(false, i18n("pkexec is not installed."));
         return;
     }
 
     QByteArray passwordInput = password.toUtf8();
     if (passwordInput.isEmpty() || passwordInput.size() > 256
         || passwordInput.contains('\n') || passwordInput.contains('\r') || passwordInput.contains('\0')) {
-        finishEnrollment(false, QStringLiteral("Enter an enrollment password of 1 to 256 bytes without line breaks."));
+        finishEnrollment(false, i18n("Enter an enrollment password of 1 to 256 bytes without line breaks."));
         return;
     }
 
     const QString openssl = trustedSystemFilePath(QStringLiteral("/usr/bin/openssl"), true);
     if (openssl.isEmpty()) {
-        finishEnrollment(false, QStringLiteral("openssl is not installed."));
+        finishEnrollment(false, i18n("openssl is not installed."));
         return;
     }
 
@@ -230,19 +232,19 @@ void SecureBootManager::importCertificates(const QString &password)
     if (!hashProcess.waitForFinished(3000)) {
         hashProcess.kill();
         hashProcess.waitForFinished(1000);
-        finishEnrollment(false, QStringLiteral("Could not generate the enrollment password hash."));
+        finishEnrollment(false, i18n("Could not generate the enrollment password hash."));
         return;
     }
     const QByteArray passwordHash = hashProcess.readAllStandardOutput().trimmed();
     if (hashProcess.exitStatus() != QProcess::NormalExit || hashProcess.exitCode() != 0
         || !passwordHash.startsWith("$6$")) {
-        finishEnrollment(false, QStringLiteral("Could not generate the enrollment password hash."));
+        finishEnrollment(false, i18n("Could not generate the enrollment password hash."));
         return;
     }
     if (!m_passwordHashFile.open()
         || m_passwordHashFile.write(passwordHash) != passwordHash.size()
         || !m_passwordHashFile.flush()) {
-        finishEnrollment(false, QStringLiteral("Could not prepare the enrollment password hash file."));
+        finishEnrollment(false, i18n("Could not prepare the enrollment password hash file."));
         return;
     }
 
@@ -256,14 +258,14 @@ void SecureBootManager::importCertificates(const QString &password)
     for (const auto &certificate : m_certificates) {
         const QString trustedPath = trustedSystemFilePath(certificate.path, false);
         if (trustedPath.isEmpty()) {
-            finishEnrollment(false, QStringLiteral("The packaged Secure Boot certificates are not available."));
+            finishEnrollment(false, i18n("The packaged Secure Boot certificates are not available."));
             return;
         }
         arguments.append(trustedPath);
     }
 
     m_running = true;
-    m_status = QStringLiteral("Requesting administrator authorization...");
+    m_status = i18n("Requesting administrator authorization...");
     Q_EMIT stateChanged();
 
     m_process.setProgram(pkexec);
@@ -345,14 +347,14 @@ bool SecureBootManager::certificateEnrolled(const QString &path) const
 QString SecureBootManager::missingRequirements() const
 {
     if (!m_uefiAvailable)
-        return QStringLiteral("This system is not booted in UEFI mode.");
+        return i18n("This system is not booted in UEFI mode.");
     if (!m_mokutilAvailable)
-        return QStringLiteral("mokutil is not installed.");
+        return i18n("mokutil is not installed.");
 
     for (const auto &certificate : m_certificates) {
         if (!trustedCertificateFile(certificate.path))
-            return QStringLiteral("The packaged Secure Boot certificates are not available.");
+            return i18n("The packaged Secure Boot certificates are not available.");
     }
 
-    return QStringLiteral("Secure Boot enrollment is unavailable.");
+    return i18n("Secure Boot enrollment is unavailable.");
 }

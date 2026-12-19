@@ -207,7 +207,7 @@ msgstr "Secure Boot"
 # "contextual:c125a2411de6d572dc89e6b8e027b306912fd4fba7945c129c4b987bd15e3a48"]]
 #: src/main.cpp:35 src/main.qml:10
 msgid "Secure Boot Manager"
-msgstr "Secure Boot Manager"
+msgstr "Gestore di Secure Boot"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -242,3 +242,96 @@ msgstr "Non disponibile"
 #: src/main.cpp:39
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
+
+#: src/securebootmanager.cpp:50
+msgid "Nitrux kernel Secure Boot certificate"
+msgstr "Certificato Secure Boot del kernel Nitrux"
+
+#: src/securebootmanager.cpp:57
+msgid "Nitrux GRUB Secure Boot certificate"
+msgstr "Certificato Secure Boot di GRUB per Nitrux"
+
+#: src/securebootmanager.cpp:73
+msgid "Could not start pkexec or mokutil."
+msgstr "Impossibile avviare pkexec o mokutil."
+
+#: src/securebootmanager.cpp:74
+msgid "The Secure Boot enrollment process stopped unexpectedly."
+msgstr "Il processo di registrazione Secure Boot si è interrotto inaspettatamente."
+
+#: src/securebootmanager.cpp:88
+msgid "The certificate is queued. Reboot and approve the request in MOK Manager using your enrollment password."
+msgstr "Il certificato è in coda. Riavvia e approva la richiesta in MOK Manager con la password di registrazione."
+
+#: src/securebootmanager.cpp:89
+msgid "The certificates are queued. Reboot and approve both requests in MOK Manager using your enrollment password."
+msgstr "I certificati sono in coda. Riavvia e approva entrambe le richieste in MOK Manager con la password di registrazione."
+
+#: src/securebootmanager.cpp:97
+#, kde-format
+msgid "mokutil could not queue the certificates.%1"
+msgstr "mokutil non ha potuto mettere i certificati in coda.%1"
+
+#: src/securebootmanager.cpp:176
+msgid "The Nitrux kernel certificate is already enrolled or queued."
+msgstr "Il certificato del kernel Nitrux è già registrato o in coda."
+
+#: src/securebootmanager.cpp:177
+msgid "The Nitrux certificates are already enrolled or queued."
+msgstr "I certificati Nitrux sono già registrati o in coda."
+
+#: src/securebootmanager.cpp:180
+msgid "Secure Boot is enabled. The Nitrux kernel certificate is ready to enroll."
+msgstr "Secure Boot è attivato. Il certificato del kernel Nitrux è pronto per la registrazione."
+
+#: src/securebootmanager.cpp:181
+msgid "Secure Boot is enabled. Both Nitrux certificates are ready to enroll."
+msgstr "Secure Boot è attivato. Entrambi i certificati Nitrux sono pronti per la registrazione."
+
+#: src/securebootmanager.cpp:183
+msgid "The Nitrux kernel certificate is ready. Secure Boot is currently disabled."
+msgstr "Il certificato del kernel Nitrux è pronto. Secure Boot è attualmente disattivato."
+
+#: src/securebootmanager.cpp:184
+msgid "Both Nitrux certificates are ready. Secure Boot is currently disabled."
+msgstr "Entrambi i certificati Nitrux sono pronti. Secure Boot è attualmente disattivato."
+
+#: src/securebootmanager.cpp:209
+msgid "pkexec is not installed."
+msgstr "pkexec non è installato."
+
+#: src/securebootmanager.cpp:216
+msgid "Enter an enrollment password of 1 to 256 bytes without line breaks."
+msgstr "Inserisci una password di registrazione da 1 a 256 byte senza interruzioni di riga."
+
+#: src/securebootmanager.cpp:222
+msgid "openssl is not installed."
+msgstr "openssl non è installato."
+
+#: src/securebootmanager.cpp:235
+msgid "Could not generate the enrollment password hash."
+msgstr "Impossibile generare l’hash della password di registrazione."
+
+#: src/securebootmanager.cpp:247
+msgid "Could not prepare the enrollment password hash file."
+msgstr "Impossibile preparare il file dell’hash della password di registrazione."
+
+#: src/securebootmanager.cpp:261
+msgid "The packaged Secure Boot certificates are not available."
+msgstr "I certificati Secure Boot forniti nei pacchetti non sono disponibili."
+
+#: src/securebootmanager.cpp:268
+msgid "Requesting administrator authorization..."
+msgstr "Richiesta di autorizzazione amministratore..."
+
+#: src/securebootmanager.cpp:350
+msgid "This system is not booted in UEFI mode."
+msgstr "Il sistema non è stato avviato in modalità UEFI."
+
+#: src/securebootmanager.cpp:352
+msgid "mokutil is not installed."
+msgstr "mokutil non è installato."
+
+#: src/securebootmanager.cpp:359
+msgid "Secure Boot enrollment is unavailable."
+msgstr "La registrazione Secure Boot non è disponibile."

@@ -123,7 +123,7 @@ msgstr "注册证书"
 # "contextual:cd945f092ac11cc0221cc900f844bd2aade89371015971ba96c96b4dbbf75edc"]]
 #: src/main.cpp:37
 msgid "Enroll the Nitrux Secure Boot certificates."
-msgstr "注册Nitrux安全启动证书。"
+msgstr "注册 Nitrux Secure Boot 证书。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -188,7 +188,7 @@ msgstr "请求授权…"
 # "contextual:ebabb9fbd0007518ed4d0241800daf78fb9ab93a16c1c3d1259390c09c17b79d"]]
 #: src/main.qml:72 src/main.qml:153
 msgid "Secure Boot"
-msgstr "安全启动"
+msgstr "Secure Boot"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -196,7 +196,7 @@ msgstr "安全启动"
 # "contextual:d2523c5e17f5546ba8e31dffcb1e99ea5ade274bdaaa12474ec5dcc3aca8f177"]]
 #: src/main.cpp:35 src/main.qml:10
 msgid "Secure Boot Manager"
-msgstr "Secure Boot Manager"
+msgstr "Secure Boot 管理器"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -229,3 +229,96 @@ msgstr "不可用"
 #: src/main.cpp:39
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
+
+#: src/securebootmanager.cpp:50
+msgid "Nitrux kernel Secure Boot certificate"
+msgstr "Nitrux 内核 Secure Boot 证书"
+
+#: src/securebootmanager.cpp:57
+msgid "Nitrux GRUB Secure Boot certificate"
+msgstr "Nitrux GRUB Secure Boot 证书"
+
+#: src/securebootmanager.cpp:73
+msgid "Could not start pkexec or mokutil."
+msgstr "无法启动 pkexec 或 mokutil。"
+
+#: src/securebootmanager.cpp:74
+msgid "The Secure Boot enrollment process stopped unexpectedly."
+msgstr "Secure Boot 注册过程意外停止。"
+
+#: src/securebootmanager.cpp:88
+msgid "The certificate is queued. Reboot and approve the request in MOK Manager using your enrollment password."
+msgstr "证书已加入队列。请重新启动，并在 MOK Manager 中使用注册密码批准请求。"
+
+#: src/securebootmanager.cpp:89
+msgid "The certificates are queued. Reboot and approve both requests in MOK Manager using your enrollment password."
+msgstr "证书已加入队列。请重新启动，并在 MOK Manager 中使用注册密码批准两项请求。"
+
+#: src/securebootmanager.cpp:97
+#, kde-format
+msgid "mokutil could not queue the certificates.%1"
+msgstr "mokutil 无法将证书加入队列。%1"
+
+#: src/securebootmanager.cpp:176
+msgid "The Nitrux kernel certificate is already enrolled or queued."
+msgstr "Nitrux 内核证书已注册或已加入队列。"
+
+#: src/securebootmanager.cpp:177
+msgid "The Nitrux certificates are already enrolled or queued."
+msgstr "Nitrux 证书已注册或已加入队列。"
+
+#: src/securebootmanager.cpp:180
+msgid "Secure Boot is enabled. The Nitrux kernel certificate is ready to enroll."
+msgstr "Secure Boot 已启用。Nitrux 内核证书已准备好注册。"
+
+#: src/securebootmanager.cpp:181
+msgid "Secure Boot is enabled. Both Nitrux certificates are ready to enroll."
+msgstr "Secure Boot 已启用。两个 Nitrux 证书均已准备好注册。"
+
+#: src/securebootmanager.cpp:183
+msgid "The Nitrux kernel certificate is ready. Secure Boot is currently disabled."
+msgstr "Nitrux 内核证书已准备就绪。Secure Boot 当前已禁用。"
+
+#: src/securebootmanager.cpp:184
+msgid "Both Nitrux certificates are ready. Secure Boot is currently disabled."
+msgstr "两个 Nitrux 证书均已准备就绪。Secure Boot 当前已禁用。"
+
+#: src/securebootmanager.cpp:209
+msgid "pkexec is not installed."
+msgstr "未安装 pkexec。"
+
+#: src/securebootmanager.cpp:216
+msgid "Enter an enrollment password of 1 to 256 bytes without line breaks."
+msgstr "请输入长度为 1 至 256 字节且不含换行符的注册密码。"
+
+#: src/securebootmanager.cpp:222
+msgid "openssl is not installed."
+msgstr "未安装 openssl。"
+
+#: src/securebootmanager.cpp:235
+msgid "Could not generate the enrollment password hash."
+msgstr "无法生成注册密码的哈希值。"
+
+#: src/securebootmanager.cpp:247
+msgid "Could not prepare the enrollment password hash file."
+msgstr "无法准备注册密码的哈希文件。"
+
+#: src/securebootmanager.cpp:261
+msgid "The packaged Secure Boot certificates are not available."
+msgstr "软件包提供的 Secure Boot 证书不可用。"
+
+#: src/securebootmanager.cpp:268
+msgid "Requesting administrator authorization..."
+msgstr "正在请求管理员授权..."
+
+#: src/securebootmanager.cpp:350
+msgid "This system is not booted in UEFI mode."
+msgstr "此系统未以 UEFI 模式启动。"
+
+#: src/securebootmanager.cpp:352
+msgid "mokutil is not installed."
+msgstr "未安装 mokutil。"
+
+#: src/securebootmanager.cpp:359
+msgid "Secure Boot enrollment is unavailable."
+msgstr "Secure Boot 注册不可用。"

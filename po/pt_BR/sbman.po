@@ -197,7 +197,7 @@ msgstr "Pedindo Autorização…"
 # "contextual:eb72e74d721fdeca501c9f38d79fb5b45e4ef55a1ed7d4cd9bdbd1e6e652aef0"]]
 #: src/main.qml:72 src/main.qml:153
 msgid "Secure Boot"
-msgstr "Segurança de Inicialização"
+msgstr "Secure Boot"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -205,7 +205,7 @@ msgstr "Segurança de Inicialização"
 # "contextual:8f7c63def560465fa96e5f1a586c106d304bfdd67ab70c3e3303d07ad6041ea4"]]
 #: src/main.cpp:35 src/main.qml:10
 msgid "Secure Boot Manager"
-msgstr "Secure Boot Manager"
+msgstr "Gerenciador de Secure Boot"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -240,3 +240,96 @@ msgstr "Não disponível"
 #: src/main.cpp:39
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Criado pela Nitrux | Construído com o MauiKit"
+
+#: src/securebootmanager.cpp:50
+msgid "Nitrux kernel Secure Boot certificate"
+msgstr "Certificado Secure Boot do kernel do Nitrux"
+
+#: src/securebootmanager.cpp:57
+msgid "Nitrux GRUB Secure Boot certificate"
+msgstr "Certificado Secure Boot do GRUB do Nitrux"
+
+#: src/securebootmanager.cpp:73
+msgid "Could not start pkexec or mokutil."
+msgstr "Não foi possível iniciar pkexec ou mokutil."
+
+#: src/securebootmanager.cpp:74
+msgid "The Secure Boot enrollment process stopped unexpectedly."
+msgstr "O processo de registro do Secure Boot foi interrompido inesperadamente."
+
+#: src/securebootmanager.cpp:88
+msgid "The certificate is queued. Reboot and approve the request in MOK Manager using your enrollment password."
+msgstr "O certificado está na fila. Reinicie e aprove a solicitação no MOK Manager com sua senha de registro."
+
+#: src/securebootmanager.cpp:89
+msgid "The certificates are queued. Reboot and approve both requests in MOK Manager using your enrollment password."
+msgstr "Os certificados estão na fila. Reinicie e aprove ambas as solicitações no MOK Manager com sua senha de registro."
+
+#: src/securebootmanager.cpp:97
+#, kde-format
+msgid "mokutil could not queue the certificates.%1"
+msgstr "O mokutil não conseguiu colocar os certificados na fila.%1"
+
+#: src/securebootmanager.cpp:176
+msgid "The Nitrux kernel certificate is already enrolled or queued."
+msgstr "O certificado do kernel do Nitrux já está registrado ou na fila."
+
+#: src/securebootmanager.cpp:177
+msgid "The Nitrux certificates are already enrolled or queued."
+msgstr "Os certificados do Nitrux já estão registrados ou na fila."
+
+#: src/securebootmanager.cpp:180
+msgid "Secure Boot is enabled. The Nitrux kernel certificate is ready to enroll."
+msgstr "O Secure Boot está ativado. O certificado do kernel do Nitrux está pronto para registro."
+
+#: src/securebootmanager.cpp:181
+msgid "Secure Boot is enabled. Both Nitrux certificates are ready to enroll."
+msgstr "O Secure Boot está ativado. Ambos os certificados do Nitrux estão prontos para registro."
+
+#: src/securebootmanager.cpp:183
+msgid "The Nitrux kernel certificate is ready. Secure Boot is currently disabled."
+msgstr "O certificado do kernel do Nitrux está pronto. O Secure Boot está desativado no momento."
+
+#: src/securebootmanager.cpp:184
+msgid "Both Nitrux certificates are ready. Secure Boot is currently disabled."
+msgstr "Ambos os certificados do Nitrux estão prontos. O Secure Boot está desativado no momento."
+
+#: src/securebootmanager.cpp:209
+msgid "pkexec is not installed."
+msgstr "O pkexec não está instalado."
+
+#: src/securebootmanager.cpp:216
+msgid "Enter an enrollment password of 1 to 256 bytes without line breaks."
+msgstr "Digite uma senha de registro de 1 a 256 bytes sem quebras de linha."
+
+#: src/securebootmanager.cpp:222
+msgid "openssl is not installed."
+msgstr "O openssl não está instalado."
+
+#: src/securebootmanager.cpp:235
+msgid "Could not generate the enrollment password hash."
+msgstr "Não foi possível gerar o hash da senha de registro."
+
+#: src/securebootmanager.cpp:247
+msgid "Could not prepare the enrollment password hash file."
+msgstr "Não foi possível preparar o arquivo de hash da senha de registro."
+
+#: src/securebootmanager.cpp:261
+msgid "The packaged Secure Boot certificates are not available."
+msgstr "Os certificados Secure Boot fornecidos nos pacotes não estão disponíveis."
+
+#: src/securebootmanager.cpp:268
+msgid "Requesting administrator authorization..."
+msgstr "Solicitando autorização de administrador..."
+
+#: src/securebootmanager.cpp:350
+msgid "This system is not booted in UEFI mode."
+msgstr "Este sistema não foi iniciado no modo UEFI."
+
+#: src/securebootmanager.cpp:352
+msgid "mokutil is not installed."
+msgstr "O mokutil não está instalado."
+
+#: src/securebootmanager.cpp:359
+msgid "Secure Boot enrollment is unavailable."
+msgstr "O registro do Secure Boot está indisponível."
